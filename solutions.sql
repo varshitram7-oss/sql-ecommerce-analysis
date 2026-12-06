@@ -25,6 +25,6 @@ SELECT c.customer_name, SUM(o.amount) AS spent FROM orders o JOIN customers c ON
 -- Q9. Products never ordered
 SELECT p.product_name FROM products p LEFT JOIN orders o ON o.product_id = p.product_id WHERE o.order_id IS NULL;
 
--- Q10. High-value orders (above Rs 20,000), labelled
+-- Q10. High-value orders (Rs 20,000 or more), labelled
 SELECT order_id, amount, CASE WHEN amount >= 50000 THEN 'Very High' WHEN amount >= 20000 THEN 'High' ELSE 'Normal' END AS value_band FROM orders WHERE amount >= 20000 ORDER BY amount DESC;
 

@@ -71,7 +71,7 @@
 | product_name |
 | --- |
 
-## Q10. High-value orders (above Rs 20,000), labelled
+## Q10. High-value orders (Rs 20,000 or more), labelled
 
 | order_id | amount | value_band |
 | --- | --- | --- |

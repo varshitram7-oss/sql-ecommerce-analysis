@@ -13,6 +13,6 @@ Type every query yourself; check against `ANSWERS.md` only after trying. `soluti
 7. How much revenue did each product category earn?
 8. Which customer spent the most overall?
 9. Which products have never been ordered? (LEFT JOIN)
-10. List all orders above Rs 20,000, labelled "High" or "Very High" (CASE WHEN).
+10. List all orders of Rs 20,000 or more, labelled "High" or "Very High" (CASE WHEN).
 
 Skills used: SELECT, WHERE, JOIN (INNER + LEFT), GROUP BY, ORDER BY, LIMIT, SUM/COUNT/AVG, CASE WHEN, date text handling.
